@@ -1,0 +1,39 @@
+body{
+    font-family:Arial,sans-serif;
+    background:#7a5646;
+    margin:0;
+}
+
+.container{
+    width:80%;
+    margin:auto;
+    padding:20px;
+}
+
+.heading{
+    text-align:center;
+}
+
+.form{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-bottom:20px;
+}
+
+input{
+    padding:10px;
+}
+
+button{
+    padding:10px;
+    cursor:pointer;
+}
+
+.card{
+    background:rgb(51, 92, 111);
+    padding:15px;
+    border-radius:10px;
+    margin:15px 0;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
